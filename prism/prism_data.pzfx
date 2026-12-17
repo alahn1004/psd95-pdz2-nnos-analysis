@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<GraphPadPrismFile PrismXMLVersion="5.00">
+  <Created>
+    <OriginalVersion CreatedByProgram="GraphPad Prism" CreatedByVersion="6.0f.254" Login="" DateTime="2026-12-17T11:41:33+00:00" />
+  </Created>
+  <InfoSequence>
+    <Ref ID="Info0" Selected="1" />
+  </InfoSequence>
+  <Info ID="Info0">
+    <Title>Project info</Title>
+    <Notes>
+      <Font Color="#000000" Face="Helvetica">PSD-95(DLG4)–nNOS 결합 선택적 차단 펩타이드 제안서 그림 데이터<BR />[Table 1] 그림 1 Ki — Bach A, et al. Sci Rep 2015;5:12157 (doi:10.1038/srep12157) Fig. 4b 에 보고된 값. 직접 측정한 값이 아님. 오차는 SEM 이고, 원 논문에 n 과 개별 측정값이 없어 N 칸은 비워 두었다. 표 형식은 Mean/SD/N 으로 저장되어 있으므로 Prism 에서 Change &gt; Format Data Table 로 Mean/SEM/N 으로 바꾸면 라벨이 맞는다. Y축은 Format Axis &gt; Scale 에서 Log10 으로 바꾼다.<BR />[Table 2] 그림 3 ipTM — 직접 실행한 Boltz-2 co-folding 결과. 조건당 diffusion_samples 5 로 얻은 모델 0~4 의 ipTM. Analyze &gt; t tests &gt; Unpaired t test 에서 Welch's correction 을 켜면 야생형 vs R121Q p=0.0028 이 나온다.</Font>
+    </Notes>
+    <Constant>
+      <Name>그림 1 출처</Name>
+      <Value>Bach et al., Sci Rep 2015;5:12157, Fig. 4b (보고값)</Value>
+    </Constant>
+    <Constant>
+      <Name>그림 3 출처</Name>
+      <Value>직접 실행한 Boltz-2 co-folding (모델 5개)</Value>
+    </Constant>
+    <Constant>
+      <Name>그림 3 Welch t-검정</Name>
+      <Value>야생형 vs R121Q p=0.0028; 야생형 vs GluN2B p=2.38e-05; R121Q vs GluN2B p=0.000243</Value>
+    </Constant>
+  </Info>
+  <TableSequence>
+    <Ref ID="Table0" Selected="1" />
+    <Ref ID="Table1" />
+  </TableSequence>
+  <Table ID="Table0" XFormat="none" YFormat="SDN" Replicates="3" TableType="OneWay" EVFormat="AsteriskAfterNumber">
+    <Title>그림 1. Ki (nM) — Bach et al. 2015 Fig. 4b 보고값, 오차는 SEM</Title>
+    <RowTitlesColumn Width="70">
+      <Subcolumn>
+        <d>PDZ2</d>
+        <d>PDZ1-2</d>
+      </Subcolumn>
+    </RowTitlesColumn>
+    <YColumn Width="267" Decimals="2" Subcolumns="3">
+      <Title>nNOS-PDZ (β-finger)</Title>
+      <Subcolumn>
+        <d>88</d>
+        <d>810</d>
+      </Subcolumn>
+      <Subcolumn>
+        <d>14</d>
+        <d>23</d>
+      </Subcolumn>
+      <Subcolumn>
+        <d />
+        <d />
+      </Subcolumn>
+    </YColumn>
+    <YColumn Width="267" Decimals="2" Subcolumns="3">
+      <Title>GluN2B C-말단 5량체</Title>
+      <Subcolumn>
+        <d>1600</d>
+        <d>4800</d>
+      </Subcolumn>
+      <Subcolumn>
+        <d>20</d>
+        <d>300</d>
+      </Subcolumn>
+      <Subcolumn>
+        <d />
+        <d />
+      </Subcolumn>
+    </YColumn>
+  </Table>
+  <Table ID="Table1" XFormat="none" YFormat="replicates" Replicates="1" TableType="OneWay" EVFormat="AsteriskAfterNumber">
+    <Title>그림 3. Boltz-2 ipTM (조건당 모델 5개)</Title>
+    <RowTitlesColumn Width="70">
+      <Subcolumn>
+        <d>model_0</d>
+        <d>model_1</d>
+        <d>model_2</d>
+        <d>model_3</d>
+        <d>model_4</d>
+      </Subcolumn>
+    </RowTitlesColumn>
+    <YColumn Width="89" Decimals="4" Subcolumns="1">
+      <Title>PDZ2 + nNOS-PDZ (야생형)</Title>
+      <Subcolumn>
+        <d>0.9283</d>
+        <d>0.9307</d>
+        <d>0.9236</d>
+        <d>0.9202</d>
+        <d>0.9131</d>
+      </Subcolumn>
+    </YColumn>
+    <YColumn Width="89" Decimals="4" Subcolumns="1">
+      <Title>PDZ2 + nNOS-PDZ R121Q (음성 대조)</Title>
+      <Subcolumn>
+        <d>0.9051</d>
+        <d>0.881</d>
+        <d>0.8699</d>
+        <d>0.8578</d>
+        <d>0.8647</d>
+      </Subcolumn>
+    </YColumn>
+    <YColumn Width="89" Decimals="4" Subcolumns="1">
+      <Title>PDZ2 + GluN2B C-말단 9량체</Title>
+      <Subcolumn>
+        <d>0.9678</d>
+        <d>0.9586</d>
+        <d>0.9635</d>
+        <d>0.9547</d>
+        <d>0.9536</d>
+      </Subcolumn>
+    </YColumn>
+  </Table>
+</GraphPadPrismFile>
